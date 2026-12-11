@@ -1,0 +1,31 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #f7f8ff;
+  background: #090b1a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, #30206b 0%, transparent 35%),
+    radial-gradient(circle at bottom right, #043d59 0%, transparent 35%),
+    #090b1a;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
